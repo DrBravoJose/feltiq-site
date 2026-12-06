@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeltIQ — AI Poker Trainer, GTO Coach &amp; Home Game Suite</title>
+  <style>
+    :root {
+      --bg: #0B0D10;
+      --surface: #14181F;
+      --felt: #0F3D2E;
+      --ink: #F2F4F7;
+      --muted: #9AA4B2;
+      --gold: #D4AF37;
+      --rule: #252C38;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 720px; margin: 56px auto; padding: 0 24px 72px; }
+    .badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: rgba(212, 175, 55, 0.1);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2.3rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 28px 0 36px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h2 { font-size: 1.02rem; margin: 0 0 8px; color: var(--gold); }
+    .card p { font-size: 0.92rem; color: var(--muted); margin: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; padding-top: 24px; border-top: 1px solid var(--rule); }
+    a { color: var(--gold); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .note { margin-top: 24px; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">FeltIQ &middot; iOS Poker Strategy Trainer</div>
+    <h1>Think Like a Pro at Every Street</h1>
+    <p class="lead">FeltIQ combines an offline No-Limit Hold'em practice table, 13&times;13 GTO range drills, hybrid AI hand reviews, and a complete live home-game toolkit in one native iOS app.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Play Offline</h2>
+        <p>Practice 6-Max Cash, Heads-Up, and SNGs against 5 distinct AI styles with live equity, pot odds, and post-hand reviews.</p>
+      </div>
+      <div class="card">
+        <h2>Train GTO</h2>
+        <p>Master 17 preflop 13&times;13 range charts, 18 postflop spots, pot-odds quizzes, and SwiftData-backed Leak Finder stats.</p>
+      </div>
+      <div class="card">
+        <h2>Home Game Suite</h2>
+        <p>Run Dynamic Island &amp; Lock Screen blind clocks, settle buy-ins with minimum transfers, and calculate 2&ndash;6 player odds.</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="./privacy/">Privacy Policy</a>
+      <a href="./terms/">Terms of Use</a>
+      <a href="./support/">Support &amp; FAQ</a>
+    </nav>
+
+    <p class="note">FeltIQ is an educational poker strategy trainer and home-game utility. It does not offer real-money gambling, wagering, prizes, or virtual chip purchases.</p>
+  </main>
+</body>
+</html>
